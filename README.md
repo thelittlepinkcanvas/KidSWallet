@@ -43,7 +43,7 @@ Before setting up KidSWallet, the following applications are needed:
 `C:\xampp\htdocs\KidSWallet`
 
 **Step 3: Configure environment variables and install dependencies**
-1. Find `.env.example` file in the KidSWallet folder.
+1. Find `.env-example` file in the KidSWallet folder.
 2. Rename it to `.env`.
 3. Open a terminal in the KidSWallet project folder.
 4. Run the following command to install the required PHP dependencies:`composer install`. This installs the dependencies listed in composer.json and composer.lock.
@@ -71,7 +71,7 @@ The database connection settings are stored in `connection.php`. Because this pr
 
 **2. Environment variables**
 
-The prototype uses the vlucas/phpdotenv library to load database configuration from the `.env` file. The required configuration includes the database host, username, password, and database name.The `.env` file is excluded from Git tracking through `.gitignore` to prevent database credentials from being uploaded to the GitHub repository. A `.env.example` file is provided to user for configuring the database connection.
+The prototype uses the vlucas/phpdotenv library to load database configuration from the `.env` file. The required configuration includes the database host, username, password, and database name.The `.env` file is excluded from Git tracking through `.gitignore` to prevent database credentials from being uploaded to the GitHub repository. A `.env-example` file is provided to user for configuring the database connection.
 
 **3. TLS**
 
