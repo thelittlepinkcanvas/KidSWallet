@@ -44,7 +44,7 @@ Before setting up KidSWallet, the following applications are needed:
 
 **Step 3: Configure environment variables and install dependencies**
 1. Find `.env.example` file in the KidSWallet folder.
-2. Rename the copied file to `.env`.
+2. Rename it to `.env`.
 3. Open a terminal in the KidSWallet project folder.
 4. Run the following command to install the required PHP dependencies:`composer install`. This installs the dependencies listed in composer.json and composer.lock.
 
